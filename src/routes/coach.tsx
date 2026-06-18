@@ -57,8 +57,8 @@ function Page() {
               <div />
               {Array.from({ length: 10 }, (_, i) => <div key={i} className="text-center text-muted-foreground">{9 + i}</div>)}
               {["Mon", "Tue", "Wed", "Thu", "Fri"].map((day, r) => (
-                <>
-                  <div key={day} className="text-muted-foreground py-1">{day}</div>
+                <Fragment key={day}>
+                  <div className="text-muted-foreground py-1">{day}</div>
                   {Array.from({ length: 10 }, (_, c) => {
                     const v = heatmap[r * 10 + c];
                     return (
@@ -67,7 +67,7 @@ function Page() {
                       }} />
                     );
                   })}
-                </>
+                </Fragment>
               ))}
             </div>
           </div>
