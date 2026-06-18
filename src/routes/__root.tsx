@@ -80,10 +80,14 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       { name: "viewport", content: "width=device-width, initial-scale=1" },
       { title: "AI Task Mate — AI-Powered Workplace Productivity" },
       { name: "description", content: "AI Task Mate combines AI assistants, team scheduling, leave management, knowledge hub, and productivity coaching in one workplace platform." },
-      { property: "og:title", content: "AI Task Mate" },
-      { property: "og:description", content: "Your AI-powered workplace operating system." },
+      { property: "og:title", content: "AI Task Mate — AI-Powered Workplace Productivity" },
+      { property: "og:description", content: "AI Task Mate combines AI assistants, team scheduling, leave management, knowledge hub, and productivity coaching in one workplace platform." },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary" },
+      { name: "twitter:title", content: "AI Task Mate — AI-Powered Workplace Productivity" },
+      { name: "twitter:description", content: "AI Task Mate combines AI assistants, team scheduling, leave management, knowledge hub, and productivity coaching in one workplace platform." },
+      { property: "og:image", content: "https://pub-bb2e103a32db4e198524a2e9ed8f35b4.r2.dev/d9fd5b6e-2c82-401f-948c-04933dc9e1f1/id-preview-c2e8c14d--b8821eb1-d022-4cc7-b2f7-4d4e9b85819f.lovable.app-1781783569189.png" },
+      { name: "twitter:image", content: "https://pub-bb2e103a32db4e198524a2e9ed8f35b4.r2.dev/d9fd5b6e-2c82-401f-948c-04933dc9e1f1/id-preview-c2e8c14d--b8821eb1-d022-4cc7-b2f7-4d4e9b85819f.lovable.app-1781783569189.png" },
     ],
     links: [
       {
